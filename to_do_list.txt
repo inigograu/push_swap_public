@@ -1,0 +1,21 @@
+TO DO: 
+
+- reread everything to find any memory leaks still present (I)
+
+Should we?
+- Claudia - I hardcoded a sort_3, should we hardcode a sort_2 or sort_5?
+Can we get lesses moves than with insertion? => (Inigo) I don't know if hardcoding small numbers will help us out that much ;P 
+- Claudia - Should every move function print it's name when used? Or should we have a print functions function (if that makes more sence? o.O? And can the moviments counter be a variable added everytime a function is used?
+=> (Inigo) - I think it makes more sense to have every move function ft_putstr its own name right before returning than to code an extra function for this
+EDIT: actually because some moves just call other moves(ss, rr...) I think we should handle it elsewhere, else we need extra variables in the normal variants of functions to flag whether they were called by the double-move functions or not
+
+- Inigo - Are we sure we're allowed to use doubly linked lists? If yes, we'll need to modify some of libft's linked list functions => Claudia - We are as there's no prohibition on the pdf. I took he freedom to Push my LIBFT and we can edit it to fit our push_swap needs :)
+
+
+EVALUATION:
+* --count-only (flag used during evaluation *live coding* that prints the amout of moves and not the moves self)
+
+ 
+Clau - radix sort 500numbers disorder 0.51 made 6784 moves
+       radix sort 100numbers disorder 0.5  made 1084 moves
+      GOOD PERFORMANCE
